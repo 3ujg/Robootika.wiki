@@ -1,8 +1,8 @@
 # Tere tüübid!
-
+![IMG_1840](https://github.com/user-attachments/assets/ce4789be-56db-47ee-8d98-1ac6e048c4fd)
 ## Kondensaator
 ### See kogub elektrit, et lasta seda välja kiiretes pursetes
-![IMG_1840](https://github.com/user-attachments/assets/f3ed7ae7-ff8d-415e-93bd-453a32353ff8)
+![IMG_1840](https://github.com/user-attachments/assets/ce4789be-56db-47ee-8d98-1ac6e048c4fd)
 ## 
 ![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
 ## LED tuled
@@ -22,3 +22,4 @@
 ## Microservo
 ### Väga täpse kontrolliga servo
 ![IMG_1832](https://github.com/user-attachments/assets/519cdace-a946-4156-9906-42a6fa4093de)
+![IMG_1840](https://github.com/user-attachments/assets/ce4789be-56db-47ee-8d98-1ac6e048c4fd)
