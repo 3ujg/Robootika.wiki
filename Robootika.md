@@ -1,7 +1,7 @@
 # Tere tüübid!
 ## Kondensaator
 ### See kogub elektrit, et lasta seda välja kiiretes pursetes
-!![IMG_1832](https://github.com/user-attachments/assets/99ab6218-037d-4a47-9bcc-7d6ccf8c94cd)
+![IMG_1832](https://github.com/user-attachments/assets/99ab6218-037d-4a47-9bcc-7d6ccf8c94cd)
 ## 
 ![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
 ## LED tuled
