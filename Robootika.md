@@ -1,7 +1,7 @@
 # Tere tüübid!
 ## Kondensaator
 ### See kogub elektrit, et lasta seda välja kiiretes pursetes
-![IMG_1840](IMG_1840.jpg)
+![IMG_1840](https://github.com/3ujg/Robootika/blob/main/IMG_1832.jpg)
 ## 
 ![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
 ## LED tuled
