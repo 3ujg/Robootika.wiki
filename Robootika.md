@@ -8,10 +8,9 @@
 
 ![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
 ## LED tuled
-### Põlevad teatud värvi
-![IMG
-![IMG_1835](https://github.com/user-attachments/assets/fd60dfd8-6dc7-49f4-a266-21a0a036e5d1)
-_1837](https://github.com/user-attachments/assets/8454c9b7-2cf4-4c3c-8142-fe73b1e1c01a)
+### Põlevad teatud vä
+![arduino ja breadboard](https://github.com/user-attachments/assets/93d134fd-3210-4a01-bdcc-c3d0885ff9a5)
+
 ## Arduino ja breadboard
 ### Arduinoga saab juhtida mitu asja
 ![IMG_1835](https://github.com/user-attachments/assets/fd60dfd8-6dc7-49f4-a266-21a0a036e5d1)
