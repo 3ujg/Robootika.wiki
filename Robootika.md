@@ -1,7 +1,7 @@
 # Tere tüübid!
 ## Kondensaator
 ### See kogub elektrit, et lasta seda välja kiiretes pursetes
-![sdasd](https://github.com/user-attachments/assets/2652b03a-d773-4c11-ab53-59c05025183b)
+
 
 ## 
 ![IMG_1832](https://github.com/user-attachments/assets/c6a77e33-efce-4827-b73f-a315614b3a36)
@@ -9,10 +9,12 @@
 ![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
 ## LED tuled
 ### Põlevad teatud värvi
-![IMG_1837](https://github.com/user-attachments/assets/8454c9b7-2cf4-4c3c-8142-fe73b1e1c01a)
-## Arduino ja ühendus laud
+![IMG
+![IMG_1835](https://github.com/user-attachments/assets/fd60dfd8-6dc7-49f4-a266-21a0a036e5d1)
+_1837](https://github.com/user-attachments/assets/8454c9b7-2cf4-4c3c-8142-fe73b1e1c01a)
+## Arduino ja breadboard
 ### Arduinoga saab juhtida mitu asja
-![IMG_1835](https://github.com/user-attachments/assets/a8727c8c-bd61-40a7-9db9-7cf978802907)
+![IMG_1835](https://github.com/user-attachments/assets/fd60dfd8-6dc7-49f4-a266-21a0a036e5d1)
 ## DG motor
 ### Liigub ringi
 ![IMG_1833](https://github.com/user-attachments/assets/6fd33b71-2432-4e25-987e-c8e5c0e4ceab)
