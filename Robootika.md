@@ -9,7 +9,7 @@
 ![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
 ## LED tuled
 ### Põlevad teatud vä
-###![arduino ja breadboard](https://github.com/user-attachments/assets/93d134fd-3210-4a01-bdcc-c3d0885ff9a5)
+### ![arduino ja breadboard](https://github.com/user-attachments/assets/93d134fd-3210-4a01-bdcc-c3d0885ff9a5)
 
 ## Arduino ja breadboard
 ### Arduinoga saab juhtida mitu asja
