@@ -17,3 +17,26 @@
 ## Microservo
 ### Väga täpse kontrolliga servo
 ![pilt](https://github.com/user-attachments/assets/f4c5f9b0-4c9c-46e0-9e0e-b251c52555bb)
+## Potentsiomeeter
+### Kontrollib millegi elektri voolu, kas kiiremini või aeglasemalt
+![pilt](https://github.com/user-attachments/assets/e3d65eef-1056-43dd-9078-91fe729c82f7)
+## Sensorimoodul
+### Aitab protsessida erinevaid asju nt värve, valgust
+![pilt](https://github.com/user-attachments/assets/cc0dab6e-233b-4264-bcc7-33d83d237b6f)
+## Fototakisti
+### Muudab takistust valguse tugevuse järgi
+![pilt](https://github.com/user-attachments/assets/895875e0-8983-48a9-9550-d49de0114dfa)
+## Nupp
+### Vajutad seda laseb elektri läbi
+![pilt](https://github.com/user-attachments/assets/13fef829-dd40-4861-b087-1048b7afa104)
+## Pieso
+### Teeb häält arduino või elektri voolu järgi
+## 9 voldise patarei ühendus
+### Juhib voolu 9V patareist millegisse
+![pilt](https://github.com/user-attachments/assets/91a8c2fd-1f6d-4014-8071-d8212dea907b)
+## Vedelkristallekraan 
+### Näitab sisestatud koodi järgi sõnu, numbreid
+![pilt](https://github.com/user-attachments/assets/b2061cec-7b82-4f45-804b-74023da77872)
+## Kaldus sensor
+### Teeb teatud asja kui kallutad seda
+![pilt](https://github.com/user-attachments/assets/4736c5d6-7e74-4fe5-8686-af9d5a08874b)
