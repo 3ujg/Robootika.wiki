@@ -8,11 +8,10 @@
 ![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
 ## LED tuled
 ### Põlevad teatud vä
-### ![arduino ja breadboard](https://github.com/user-attachments/assets/93d134fd-3210-4a01-bdcc-c3d0885ff9a5)
-
+![pilt](https://github.com/user-attachments/assets/b8cee398-0df7-401d-961c-56bba5ead646)
 ## Arduino ja breadboard
 ### Arduinoga saab juhtida mitu asja
-![IMG_1835](https://github.com/user-attachments/assets/fd60dfd8-6dc7-49f4-a266-21a0a036e5d1)
+![pilt](https://github.com/user-attachments/assets/b8cee398-0df7-401d-961c-56bba5ead646)
 ## DC motor
 ### Liigub ringi
 ![pilt](https://github.com/user-attachments/assets/717fbe79-6405-4fe4-858e-e7bd6390f1d5)
