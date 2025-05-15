@@ -1,27 +1,19 @@
 # Tere tüübid!
 ## Kondensaator
 ### See kogub elektrit, et lasta seda välja kiiretes pursetes
-
-## 
-![IMG_1832](https://github.com/user-attachments/assets/c6a77e33-efce-4827-b73f-a315614b3a36)
-
-![IMG_1836](https://github.com/user-attachments/assets/b5d59fd5-d6df-4d6c-9546-c525f57db040)
+![pilt](https://github.com/user-attachments/assets/c363926a-a1b1-4668-b5c2-a5bf3685543f)
 ## LED tuled
-### Põlevad teatud vä
-![pilt](https://github.com/user-attachments/assets/b8cee398-0df7-401d-961c-56bba5ead646)
+### Põlevad teatud värvi tähistatud plasti järgi 
+![pilt](https://github.com/user-attachments/assets/42a54909-da64-48a5-852a-6f0cfe7cee28)
 ## Arduino ja breadboard
-### Arduinoga saab juhtida mitu asja
+### Arduinoga saab juhtida elektrid ja signaale, et teha teatud asju 
 ![pilt](https://github.com/user-attachments/assets/b8cee398-0df7-401d-961c-56bba5ead646)
 ## DC motor
 ### Liigub ringi
 ![pilt](https://github.com/user-attachments/assets/717fbe79-6405-4fe4-858e-e7bd6390f1d5)
 ## Takistid
-### Takistavad elektri voolu
-![IMG_1838](https://github.com/user-attachments/assets/77356b0b-9dc6-4d2d-9c6a-1ea5d2c1d179)
-## Ühendus laud
-![IMG_1841](https://github.com/user-attachments/assets/9b3bbc37-3403-4fdb-8734-b90361f98723)
+### Et vool ei läheks ühe hoobiga kõik üle vaid ühe ja sama täpse kiirusega. 220 oom kuni 10 kilooom
+![pilt](https://github.com/user-attachments/assets/1cd73c31-931c-4b5d-affe-0d8ca9e46b07)
 ## Microservo
 ### Väga täpse kontrolliga servo
 ![pilt](https://github.com/user-attachments/assets/f4c5f9b0-4c9c-46e0-9e0e-b251c52555bb)
-
-![IMG_1840](https://github.com/user-attachments/assets/ce4789be-56db-47ee-8d98-1ac6e048c4fd)
