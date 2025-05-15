@@ -13,9 +13,9 @@
 ## Arduino ja breadboard
 ### Arduinoga saab juhtida mitu asja
 ![IMG_1835](https://github.com/user-attachments/assets/fd60dfd8-6dc7-49f4-a266-21a0a036e5d1)
-## DG motor
+## DC motor
 ### Liigub ringi
-![IMG_1833](https://github.com/user-attachments/assets/6fd33b71-2432-4e25-987e-c8e5c0e4ceab)
+![pilt](https://github.com/user-attachments/assets/717fbe79-6405-4fe4-858e-e7bd6390f1d5)
 ## Takistid
 ### Takistavad elektri voolu
 ![IMG_1838](https://github.com/user-attachments/assets/77356b0b-9dc6-4d2d-9c6a-1ea5d2c1d179)
