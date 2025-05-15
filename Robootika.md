@@ -2,7 +2,6 @@
 ## Kondensaator
 ### See kogub elektrit, et lasta seda välja kiiretes pursetes
 
-
 ## 
 ![IMG_1832](https://github.com/user-attachments/assets/c6a77e33-efce-4827-b73f-a315614b3a36)
 
@@ -24,5 +23,6 @@
 ![IMG_1841](https://github.com/user-attachments/assets/9b3bbc37-3403-4fdb-8734-b90361f98723)
 ## Microservo
 ### Väga täpse kontrolliga servo
-![IMG_1832](https://github.com/user-attachments/assets/519cdace-a946-4156-9906-42a6fa4093de)
+![pilt](https://github.com/user-attachments/assets/f4c5f9b0-4c9c-46e0-9e0e-b251c52555bb)
+
 ![IMG_1840](https://github.com/user-attachments/assets/ce4789be-56db-47ee-8d98-1ac6e048c4fd)
