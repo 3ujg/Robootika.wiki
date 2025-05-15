@@ -8,8 +8,8 @@
 ## Arduino ja breadboard
 ### Arduinoga saab juhtida elektrid ja signaale, et teha teatud asju 
 ![pilt](https://github.com/user-attachments/assets/b8cee398-0df7-401d-961c-56bba5ead646)
-## DC motor
-### Liigub ringi
+## Servo mootor
+### Liigub ringi ainult 180 kraadi
 ![pilt](https://github.com/user-attachments/assets/717fbe79-6405-4fe4-858e-e7bd6390f1d5)
 ## Takistid
 ### Et vool ei läheks ühe hoobiga kõik üle vaid ühe ja sama täpse kiirusega. 220 oom kuni 10 kilooom
