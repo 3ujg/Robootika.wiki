@@ -41,5 +41,16 @@
 ## Kaldus sensor
 ### Kui kalutad seda annab signaali, et teha koodi järgi midagi.
 ![pilt](https://github.com/user-attachments/assets/4736c5d6-7e74-4fe5-8686-af9d5a08874b)
-##
-###
+## alalisvoolumootor
+### Töötab magneetiliselt mähisega.
+![image](https://github.com/user-attachments/assets/363697d7-4762-4113-8f4b-19a6675b345c)
+## Isased päise tihvtid
+### Sellega saab teha naissoost päise ühendused isaseks.
+![image](https://github.com/user-attachments/assets/338b894e-3124-425e-8c23-5700bcf51a2f)
+## transistor
+### Sellega saab võimendada sisendeid.
+![image](https://github.com/user-attachments/assets/281db8a7-402c-46ee-af26-88958a6a897b)
+## USB kaabel
+### Sellega saab üles laadida koodi ja annab voolu arduinole.
+![image](https://github.com/user-attachments/assets/4b1d7cdf-7ff7-434f-8baa-4fa893d95eaf)
+
