@@ -15,7 +15,7 @@
 ## Takistid
 ### Piirab voolutugevust ühest otsast teise erinevate pinge suurustega, 220 oomi kuni 10 kilooomi.
 ![pilt](https://github.com/user-attachments/assets/1cd73c31-931c-4b5d-affe-0d8ca9e46b07)
-## Microservo
+## Mikro servo
 ### Väiksem servo mootor millel on ka nõrgem jõud
 ![pilt](https://github.com/user-attachments/assets/f4c5f9b0-4c9c-46e0-9e0e-b251c52555bb)
 ## Potentsiomeeter
@@ -30,7 +30,7 @@
 ## Nupp
 ### See on analog transistor, kui vajutad siis laseb elektrivoolu teisele poolele üle.
 ![pilt](https://github.com/user-attachments/assets/13fef829-dd40-4861-b087-1048b7afa104)
-## Pieso
+## Pieeso
 ### Pieesoelektriline kõlar tektiab häält läbi kwartzi pigistamise mis tekitab pieesoelektrit.
 ## 9 voldise patarei ühendus
 ### Juhib voolu 9V patareist mingisse seadmesse nt breadboard
@@ -41,3 +41,5 @@
 ## Kaldus sensor
 ### Kui kalutad seda annab signaali, et teha koodi järgi midagi.
 ![pilt](https://github.com/user-attachments/assets/4736c5d6-7e74-4fe5-8686-af9d5a08874b)
+##
+###
